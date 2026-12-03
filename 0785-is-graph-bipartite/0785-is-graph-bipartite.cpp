@@ -1,29 +1,25 @@
 class Solution {
   public:
+    bool dfs(vector<vector<int>> &adj, vector<int> &arr, int node, int col) {
+      arr[node] = col;
+      for (auto x : adj[node]) {
+        if (arr[x] == -1) {
+          if (!dfs(adj, arr, x, !col))
+            return false;
+        } else if (arr[x] == arr[node])
+          return false;
+      }
+      return true;
+    }
     bool isBipartite(vector<vector<int>> &adj) {
       // code here
       int n = adj.size();
       int m = adj[0].size();
       vector<int> arr(n, -1);
-      queue<int> q;
       for (int i = 0; i < n; i++) {
         if (arr[i] == -1) {
-          q.push(i);
-          arr[i] = 0;
-          while (!q.empty()) {
-            int node = q.front();
-            q.pop();
-
-            for (auto x : adj[node]) {
-
-              if (arr[x] == -1) {
-                arr[x] = !arr[node];
-                q.push(x);
-              } else if (arr[x] == arr[node]) {
-                return false;
-              }
-            }
-          }
+          if (!dfs(adj, arr, i, 0))
+            return false;
         }
       }
       return true;
