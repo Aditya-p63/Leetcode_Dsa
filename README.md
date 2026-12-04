@@ -728,6 +728,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0994-rotting-oranges) |
@@ -808,6 +809,7 @@
 | [0437-path-sum-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0437-path-sum-iii) |
 | [0733-flood-fill](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0938-range-sum-of-bst) |
 | [1020-number-of-enclaves](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1020-number-of-enclaves) |
@@ -854,6 +856,7 @@
 | ------- |
 | [0133-clone-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0133-clone-graph) |
 | [0785-is-graph-bipartite](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1791-find-center-of-star-graph) |
@@ -990,9 +993,18 @@
 ## Topological Sort
 |  |
 | ------- |
+| [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
