@@ -24,7 +24,7 @@ class Solution {
       vector<int> ans(n,0);
       for (int i = 0; i < n; i++) {
         if (vis[i] == 0) {
-          bool flag = dfs(adj, vis, path, i,ans);
+          dfs(adj, vis, path, i,ans);
         }
       }
       vector<int>arr;
