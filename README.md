@@ -299,6 +299,7 @@
 | [2540-minimum-common-value](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2540-minimum-common-value) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3649-number-of-perfect-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3649-number-of-perfect-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -597,6 +598,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3602-hexadecimal-and-hexatrigesimal-conversion) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
