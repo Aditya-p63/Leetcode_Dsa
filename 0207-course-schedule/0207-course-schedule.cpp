@@ -1,36 +1,52 @@
 class Solution {
-  public:
-    bool canFinish(int n, vector<vector<int>> &pre) {
-      vector<vector<int>> adj(n);
+public:
+    bool dfs(vector<vector<int>> &adj, vector<int> &vis,
+             vector<int> &path, int node) {
 
-      for (int i = 0; i < pre.size(); i++) {
-        int u = pre[i][1];
-        int v = pre[i][0];
-        adj[u].push_back(v);
-      }
-      vector<int> frq(n, 0);
-      vector<int> ans;
-      queue<int> q;
-      for (int i = 0; i < n; i++) {
-        for (auto x : adj[i]) {
-          frq[x]++;
-        }
-      }
-      for (int i = 0; i < n; i++) {
-        if (frq[i] == 0)
-          q.push(i);
-      }
-      while (q.size() > 0) {
-        int node = q.front();
-        q.pop();
-        ans.push_back(node);
+        vis[node] = 1;
+        path[node] = 1;
+
         for (auto x : adj[node]) {
-          frq[x]--;
-          if (frq[x] == 0)
-            q.push(x);
+            if (vis[x] == 0) {
+                if (dfs(adj, vis, path, x))
+                    return true;
+            }
+            else if (path[x]) {
+                return true;
+            }
         }
-      }
-      if(ans.size()==n) return true;
-      return false;
+
+        path[node] = 0;
+        return false;
+    }
+
+    bool isCyclic(vector<vector<int>> &adj) {
+        int n = adj.size();
+
+        vector<int> vis(n, 0);
+        vector<int> path(n, 0);
+
+        for (int i = 0; i < n; i++) {
+            if (vis[i] == 0) {
+                if (dfs(adj, vis, path, i))
+                    return true;
+            }
+        }
+
+        return false;
+    }
+
+    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
+
+        vector<vector<int>> adj(numCourses);
+
+        for (int i = 0; i < prerequisites.size(); i++) {
+            int u = prerequisites[i][1];
+            int v = prerequisites[i][0];
+
+            adj[u].push_back(v);
+        }
+
+        return !isCyclic(adj);
     }
 };
