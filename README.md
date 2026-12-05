@@ -724,6 +724,7 @@
 | [0133-clone-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0207-course-schedule) |
 | [0322-coin-change](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0733-flood-fill) |
@@ -803,6 +804,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0207-course-schedule) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0417-pacific-atlantic-water-flow) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
@@ -855,6 +857,7 @@
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0133-clone-graph) |
+| [0207-course-schedule](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0207-course-schedule) |
 | [0785-is-graph-bipartite](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0841-keys-and-rooms) |
@@ -993,11 +996,13 @@
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0207-course-schedule) |
 | [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Kosaraju's Algorithm
 |  |
