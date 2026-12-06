@@ -1,27 +1,27 @@
 class Solution {
-  public:
-    bool canPartition(vector<int> &arr) {
-      // code here
-      int n = arr.size();
-      int sum = 0;
-      for (int i = 0; i < n; i++)
-        sum += arr[i];
-      if (sum % 2 == 1)
-        return false;
-      vector<vector<bool>> dp(n + 1, vector<bool>(sum + 1, false));
-      for (int i = 0; i <= n; i++)
-        dp[i][0] = true;
+public:
+    vector<vector<int>> dp;
+    bool f(vector<int>& arr, int sum, int curr, int idx) {
+        if (curr == (sum / 2))
+            return true;
 
-      for (int j = 1; j <= sum; j++)
-        dp[0][j] = false;
-      for (int i = 1; i < n + 1; i++) {
-        for (int j = 1; j < (sum/2) + 1; j++) {
-          if (arr[i - 1] <= j)
-            dp[i][j] = dp[i - 1][j] || dp[i - 1][j - arr[i - 1]];
-          else
-            dp[i][j] = dp[i - 1][j];
-        }
-      }
-      return dp[n][sum/2];
+        if (curr > sum / 2 || idx >= arr.size())
+            return false;
+        if (dp[idx][curr] != -1)
+            return dp[idx][curr];
+        return dp[idx][curr] = f(arr, sum, curr + arr[idx], idx + 1) ||
+                               f(arr, sum, curr, idx + 1);
+    }
+    bool canPartition(vector<int>& arr) {
+        // code here
+        int n = arr.size();
+        int sum = 0;
+        for (int i = 0; i < n; i++)
+            sum += arr[i];
+        if (sum % 2 == 1)
+            return false;
+        dp.assign(arr.size(), vector<int>(sum/2 + 1, -1));
+
+        return f(arr, sum, 0, 0);
     }
 };
