@@ -1,7 +1,19 @@
 class Solution {
 public:
+    unordered_map<int, vector<int>> adj;
+    vector<int> eulerPath;
+
+    void dfs(int node) {
+        while (!adj[node].empty()) {
+            int nextNode = adj[node].back();
+            adj[node].pop_back();
+            dfs(nextNode);
+        }
+
+        eulerPath.push_back(node);
+    }
+
     vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
-        unordered_map<int, vector<int>> adj;
         unordered_map<int, int> indegree, outdegree;
 
         for (auto& edge : pairs) {
@@ -17,36 +29,21 @@ public:
 
         for (auto& it : adj) {
             int node = it.first;
+
             if (outdegree[node] - indegree[node] == 1) {
                 startNode = node;
                 break;
             }
         }
 
-        vector<int> EulerPath;
-        stack<int> st;
-        st.push(startNode);
+        dfs(startNode);
 
-        while (!st.empty()) {
-            int curr = st.top();
-
-            if (!adj[curr].empty()) {
-                int ngbr = adj[curr].back();
-                adj[curr].pop_back();
-                st.push(ngbr);
-            } 
-            else {
-                EulerPath.push_back(curr);
-                st.pop();
-            }
-        }
-
-        reverse(EulerPath.begin(), EulerPath.end());
+        reverse(eulerPath.begin(), eulerPath.end());
 
         vector<vector<int>> result;
 
-        for (int i = 0; i < EulerPath.size() - 1; i++) {
-            result.push_back({EulerPath[i], EulerPath[i + 1]});
+        for (int i = 0; i < eulerPath.size() - 1; i++) {
+            result.push_back({eulerPath[i], eulerPath[i + 1]});
         }
 
         return result;
