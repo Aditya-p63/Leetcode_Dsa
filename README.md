@@ -120,6 +120,7 @@
 | [2057-smallest-index-with-equal-value](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2057-smallest-index-with-equal-value) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2094-finding-3-digit-even-numbers) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -826,6 +827,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
@@ -870,6 +872,7 @@
 | [0841-keys-and-rooms](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1791-find-center-of-star-graph) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
 ## Union-Find
 |  |
 | ------- |
@@ -1029,4 +1032,16 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0416-partition-equal-subset-sum) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
