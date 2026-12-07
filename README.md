@@ -185,6 +185,7 @@
 | [0037-sudoku-solver](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0138-copy-list-with-random-pointer) |
@@ -380,6 +381,7 @@
 | [0046-permutations](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0090-subsets-ii) |
+| [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -574,6 +576,7 @@
 | [0038-count-and-say](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0058-length-of-last-word) |
 | [0115-distinct-subsequences](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0115-distinct-subsequences) |
+| [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0151-reverse-words-in-a-string) |
@@ -727,6 +730,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0133-clone-graph) |
@@ -1050,5 +1054,6 @@
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
