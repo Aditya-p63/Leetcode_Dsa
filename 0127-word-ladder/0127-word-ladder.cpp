@@ -23,6 +23,6 @@ class Solution {
             curr[i] = org;
             }
         }
-        return 0;
+        return 0+0;
     }
 };
