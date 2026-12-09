@@ -1,27 +1,28 @@
 class Solution {
 public:
-    int coinChange(vector<int>& arr, int T) {
+using ll = long long;
+    int coinChange(vector<int> &arr, int sum) {
         int n = arr.size();
+        int mod = 1e9 + 7;
 
-        vector<int> prev(T + 1, 0);
-        vector<int> cur(T + 1, 0);
+        vector<vector<ll>> dp(n + 1, vector<ll>(sum + 1, INT_MAX));
 
-        for (int i = 0; i <= T; i++) {
-            if (i % arr[0] == 0) prev[i] = i / arr[0];
-            else prev[i] = 1e9;
-        }
-        for (int ind = 1; ind < n; ind++) {
-            for (int target = 0; target <= T; target++) {
-                int notTake = prev[target];
-                int take = 1e9;
-                if (arr[ind] <= target)
-                    take = 1 + cur[target - arr[ind]];
-                cur[target] = min(notTake, take);
+        for (int i = 0; i <= n; i++)
+            dp[i][0] = 0;
+
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= sum; j++) {
+
+                if (arr[i - 1] <= j) {
+                    dp[i][j] = min(dp[i - 1][j] ,1+
+                                dp[i][j - arr[i - 1]]) ;
+                }
+                else {
+                    dp[i][j] = dp[i - 1][j];
+                }
             }
-            prev = cur;
         }
-        int ans = prev[T];
-        if (ans >= 1e9) return -1;
-        return ans;
+
+        return dp[n][sum] == INT_MAX ? -1 :dp[n][sum];
     }
 };
