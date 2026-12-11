@@ -1,59 +1,87 @@
-
-class MyDSU {
-    vector<int> par, size;
-
+class DisjointSet {
 public:
-    MyDSU(int n) {
-        par.resize(n);
-        size.resize(n, 1);
+    vector<int> rank, parent, size;
 
-        for (int i = 0; i < n; i++)
-            par[i] = i;
+    DisjointSet(int n) {
+        rank.resize(n + 1, 0);
+        parent.resize(n + 1);
+        size.resize(n + 1, 1);
+
+        for (int i = 0; i <= n; i++)
+            parent[i] = i;
     }
 
-    int find(int x) {
-        if (par[x] == x)
-            return x;
+    int findUPar(int node) {
+        if (node == parent[node])
+            return node;
 
-        return par[x] = find(par[x]);
+        return parent[node] = findUPar(parent[node]);
     }
 
-    void unionSet(int x, int y) {
-        int ux = find(x);
-        int uy = find(y);
+    void unionByRank(int u, int v) {
+        int ulp_u = findUPar(u);
+        int ulp_v = findUPar(v);
 
-        if (ux == uy) return;
+        if (ulp_u == ulp_v) return;
 
-        if (size[ux] < size[uy]) {
-            par[ux] = uy;
-            size[uy] += size[ux];
+        if (rank[ulp_u] < rank[ulp_v])
+            parent[ulp_u] = ulp_v;
+        else if (rank[ulp_v] < rank[ulp_u])
+            parent[ulp_v] = ulp_u;
+        else {
+            parent[ulp_v] = ulp_u;
+            rank[ulp_u]++;
+        }
+    }
+
+    void unionBySize(int u, int v) {
+        int ulp_u = findUPar(u);
+        int ulp_v = findUPar(v);
+
+        if (ulp_u == ulp_v) return;
+
+        if (size[ulp_u] < size[ulp_v]) {
+            parent[ulp_u] = ulp_v;
+            size[ulp_v] += size[ulp_u];
         }
         else {
-            par[uy] = ux;
-            size[ux] += size[uy];
+            parent[ulp_v] = ulp_u;
+            size[ulp_u] += size[ulp_v];
         }
     }
 };
 
 class Solution {
-  public:
-    int makeConnected(int V, vector<vector<int>>& edges) {
-        // code here
-        MyDSU my(V);
-        int n = 0;
-        for(auto x : edges){
-            int u = x[0];
-            int v = x[1];
-            n++;
-            if(my.find(u)!=my.find(v)){
-                my.unionSet(u,v);
+public:
+    int makeConnected(int n, vector<vector<int>>& edges) {
+        DisjointSet ds(n);
+
+        int cntExtras = 0;
+
+        for (auto it : edges) {
+            int u = it[0];
+            int v = it[1];
+
+            if (ds.findUPar(u) == ds.findUPar(v)) {
+                cntExtras++;
+            }
+            else {
+                ds.unionBySize(u, v);
             }
         }
-        int ans = 0;
-        if(n < V-1) return -1;
-        for(int i = 0; i < V; i++){
-            if(my.find(i)==i) ans++;
+
+        int cntC = 0;
+
+        for (int i = 0; i < n; i++) {
+            if (ds.parent[i] == i)
+                cntC++;
         }
-        return ans-1;
+
+        int ans = cntC - 1;
+
+        if (cntExtras >= ans)
+            return ans;
+
+        return -1;
     }
 };
