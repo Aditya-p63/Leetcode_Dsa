@@ -1,16 +1,13 @@
 class MyDSU {
 public:
     vector<int> par, rank;
-    int ans = 0;
 
     MyDSU(int n) {
-        par.resize(n + 1);
-        rank.resize(n + 1, 0);
+        par.resize(n);
+        rank.resize(n, 0);
 
-        for (int i = 0; i <= n; i++)
+        for (int i = 0; i < n; i++)
             par[i] = i;
-
-        ans = n;
     }
 
     int find(int x) {
@@ -27,8 +24,6 @@ public:
         if (ux == uy)
             return;
 
-        ans--;
-
         if (rank[ux] < rank[uy])
             par[ux] = uy;
         else if (rank[ux] > rank[uy])
@@ -42,19 +37,25 @@ public:
 
 class Solution {
 public:
-    int findCircleNum(vector<vector<int>>& edges) {
-        int V = edges.size();
+    int findCircleNum(vector<vector<int>>& isConnected) {
+        int V = isConnected.size();
 
         MyDSU my(V);
 
         for (int i = 0; i < V; i++) {
             for (int j = i + 1; j < V; j++) {
-                if (edges[i][j] == 1) {
+                if (isConnected[i][j] == 1)
                     my.unionSet(i, j);
-                }
             }
         }
 
-        return my.ans;
+        int ans = 0;
+
+        for (int i = 0; i < V; i++) {
+            if (my.find(i) == i)
+                ans++;
+        }
+
+        return ans;
     }
 };
