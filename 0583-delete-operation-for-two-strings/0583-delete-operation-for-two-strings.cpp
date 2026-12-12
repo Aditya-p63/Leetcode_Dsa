@@ -20,6 +20,6 @@ class Solution {
       // code here
       int n = s1.size(), m = s2.size();
       int ans = lcs(s1, s2);
-      return abs(n-ans)+abs(m-ans)-1;
+      return abs(n-ans)+abs(m-ans);
     }
 };
