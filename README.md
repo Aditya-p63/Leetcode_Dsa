@@ -215,6 +215,7 @@
 | [0721-accounts-merge](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0721-accounts-merge) |
 | [0771-jewels-and-stones](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0771-jewels-and-stones) |
 | [0781-rabbits-in-forest](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0781-rabbits-in-forest) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1357-apply-discount-every-n-orders](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1357-apply-discount-every-n-orders) |
@@ -885,6 +886,7 @@
 | [0827-making-a-large-island](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0827-making-a-large-island) |
 | [0841-keys-and-rooms](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0938-range-sum-of-bst) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1020-number-of-enclaves) |
 | [1034-coloring-a-border](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1034-coloring-a-border) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -938,6 +940,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0841-keys-and-rooms) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -954,6 +957,7 @@
 | [0721-accounts-merge](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0827-making-a-large-island) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1267-count-servers-that-communicate) |
@@ -1082,6 +1086,7 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0785-is-graph-bipartite) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Topological Sort
 |  |
 | ------- |
