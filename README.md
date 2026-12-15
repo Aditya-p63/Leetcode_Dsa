@@ -656,6 +656,7 @@
 | [2301-match-substring-after-replacement](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2301-match-substring-after-replacement) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3110-score-of-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3110-score-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3602-hexadecimal-and-hexatrigesimal-conversion) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3863-minimum-operations-to-sort-a-string) |
