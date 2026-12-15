@@ -164,6 +164,7 @@
 | [3005-count-elements-with-maximum-frequency](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3024-type-of-triangle](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3024-type-of-triangle) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3151-special-array-i](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3151-special-array-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -770,6 +771,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2974-minimum-number-game) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## Bucket Sort
 |  |
@@ -958,6 +960,7 @@
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [2608-shortest-cycle-in-a-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2608-shortest-cycle-in-a-graph) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 ## Union-Find
 |  |
 | ------- |
@@ -1172,6 +1175,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 ## String Matching
 |  |
 | ------- |
