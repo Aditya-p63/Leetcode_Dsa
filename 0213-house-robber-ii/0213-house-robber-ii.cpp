@@ -1,16 +1,23 @@
 class Solution {
 public:
-    int f(vector<int>& arr, int n, int end, vector<int>& dp) {
-        if (n < end)
-            return 0;
+    int solve(vector<int>& arr, int start, int end) {
+        int n = arr.size();
+        vector<int> dp(n, 0);
 
-        if (dp[n] != -1)
-            return dp[n];
+        dp[start] = arr[start];
 
-        int take = arr[n] + f(arr, n - 2, end, dp);
-        int nottake = f(arr, n - 1, end, dp);
+        for (int i = start + 1; i <= end; i++) {
+            int take = arr[i];
 
-        return dp[n] = max(take, nottake);
+            if (i > start + 1)
+                take += dp[i - 2];
+
+            int nottake = dp[i - 1];
+
+            dp[i] = max(take, nottake);
+        }
+
+        return dp[end];
     }
 
     int rob(vector<int>& arr) {
@@ -19,11 +26,8 @@ public:
         if (n == 1)
             return arr[0];
 
-        vector<int> dp1(n, -1);
-        vector<int> dp2(n, -1);
-
-        int ans1 = f(arr, n - 2, 0, dp1);
-        int ans2 = f(arr, n - 1, 1, dp2);
+        int ans1 = solve(arr, 0, n - 2);
+        int ans2 = solve(arr, 1, n - 1);
 
         return max(ans1, ans2);
     }
