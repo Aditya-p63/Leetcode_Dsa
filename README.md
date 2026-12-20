@@ -61,6 +61,7 @@
 | [0496-next-greater-element-i](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0542-01-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0721-accounts-merge) |
@@ -275,6 +276,7 @@
 | [0200-number-of-islands](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0240-search-a-2d-matrix-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0417-pacific-atlantic-water-flow) |
+| [0542-01-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0733-flood-fill) |
 | [0827-making-a-large-island](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0827-making-a-large-island) |
@@ -468,6 +470,7 @@
 | [0494-target-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0583-delete-operation-for-two-strings) |
 | [0650-2-keys-keyboard](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0650-2-keys-keyboard) |
 | [0678-valid-parenthesis-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0678-valid-parenthesis-string) |
@@ -821,6 +824,7 @@
 | [0210-course-schedule-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0417-pacific-atlantic-water-flow) |
+| [0542-01-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0721-accounts-merge) |
