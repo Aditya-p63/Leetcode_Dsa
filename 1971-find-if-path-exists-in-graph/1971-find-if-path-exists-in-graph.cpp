@@ -1,31 +1,35 @@
 class Solution {
 public:
-    bool validPath(int n, vector<vector<int>>& edges, int u, int v) {
-        // code here
-        vector<vector<int>> adj(n);
-        for (auto x : edges) {
-            int u = x[0], v = x[1];
-            adj[u].push_back(v);
-            adj[v].push_back(u);
-        }
-        queue<int> q;
-        vector<int> vis(n, 0);
-        q.push(u);
-        vis[u] = 1;
-        if (u == v)
+    bool dfs(int node, int v, vector<vector<int>>& adj, vector<int>& vis) {
+
+        if (node == v)
             return true;
-        while (q.size() > 0) {
-            int node = q.front();
-            q.pop();
-            for (auto x : adj[node]) {
-                if (!vis[x]) {
-                    if (x == v)
-                        return true;
-                    vis[x] = 1;
-                    q.push(x);
-                }
+
+        vis[node] = 1;
+
+        for (auto x : adj[node]) {
+            if (!vis[x]) {
+                if (dfs(x, v, adj, vis))
+                    return true;
             }
         }
+
         return false;
+    }
+
+    bool validPath(int n, vector<vector<int>>& edges, int u, int v) {
+
+        vector<vector<int>> adj(n);
+
+        for (auto x : edges) {
+            int a = x[0], b = x[1];
+
+            adj[a].push_back(b);
+            adj[b].push_back(a);
+        }
+
+        vector<int> vis(n, 0);
+
+        return dfs(u, v, adj, vis);
     }
 };
