@@ -1,18 +1,23 @@
 class Solution {
 public:
-    int f(vector<vector<int>>& grid, int m, int n , vector<vector<int>>&dp) {
-        if (m == 0 && n == 0)
-            return grid[0][0];
-        if (m < 0 || n < 0)
-            return INT_MAX;
-            if(dp[m][n]!=-1) return dp[m][n];
-        long long int  left = (long long int)grid[m][n] + f(grid, m - 1, n , dp);
-        long long int right = (long long int) grid[m][n] + f(grid, m, n - 1 , dp);
-        return dp[m][n] =  min(left, right);
-    }
     int minPathSum(vector<vector<int>>& grid) {
         int n = grid.size(), m = grid[0].size();
-        vector<vector<int>>dp(n,vector<int>(m,-1));
-        return f(grid, n - 1, m - 1, dp);
+        vector<vector<long long int>> dp(n, vector<long long int>(m, 0));
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < m; j++) {
+                if (i == 0 && j == 0) {
+                    dp[i][j] = grid[i][j];
+                    continue;
+                }
+                long long int left = INT_MAX;
+                long long int right = INT_MAX;
+                if (i > 0)
+                    left = (long long int)grid[i][j] + dp[i - 1][j];
+                if (j > 0)
+                    right = (long long int)grid[i][j] + dp[i][j - 1];
+                 dp[i][j] = min(left, right);
+            }
+        }
+        return dp[n - 1][m - 1];
     }
 };
