@@ -1,39 +1,48 @@
 class Solution {
 public:
-    int m, n;
-    vector<vector<int>> directions = {{0, 1}, {0, -1}, {1, 0}, {-1, 0}};
+    int countIslands(vector<vector<int>>& adj, int k) {
+        int n = adj.size(), m = adj[0].size();
+        long long int count = 0;
+        int ans = 0;
 
-    long long dfs(int i, int j, vector<vector<int>>& grid) {
-        long long sum = grid[i][j];
-        grid[i][j] = 0;
+        queue<pair<int, int>> q;
 
-        for (vector<int>& dir : directions) {
-            int i_ = i + dir[0];
-            int j_ = j + dir[1];
+        int dx[] = {-1, 1, 0, 0};
+        int dy[] = {0, 0, -1, 1};
 
-            if (i_ >= 0 && i_ < m && j_ >= 0 && j_ < n && grid[i_][j_] > 0) {
-                sum += dfs(i_, j_, grid);
-            }
-        }
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < m; j++) {
 
-        return sum;
-    }
-    int countIslands(vector<vector<int>>& grid, int k) {
-        m = grid.size();
-        n = grid[0].size();
+                if (adj[i][j] > 0) {
+                    q.push({i, j});
+                    count += adj[i][j];
+                    adj[i][j] = 0;
 
-        int count = 0;
+                    while (!q.empty()) {
+                        int x = q.front().first;
+                        int y = q.front().second;
+                        q.pop();
 
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                if (grid[i][j] > 0) {
-                    long long sum = dfs(i, j, grid);
-                    if (sum % k == 0)
-                        count++;
+                        for (int k = 0; k < 4; k++) {
+                            int nx = x + dx[k];
+                            int ny = y + dy[k];
+
+                            if (nx >= 0 && nx < n && ny >= 0 && ny < m &&
+                                adj[nx][ny] > 0) {
+
+                                q.push({nx, ny});
+                                count+=adj[nx][ny];
+                                adj[nx][ny] = 0;
+                            }
+                        }
+                    }
+                    if (count % k == 0)
+                        ans++;
+                    count = 0;
                 }
             }
         }
 
-        return count;
+        return ans;
     }
 };
