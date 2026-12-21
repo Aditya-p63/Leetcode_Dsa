@@ -167,6 +167,7 @@
 | [2643-row-with-maximum-ones](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2643-row-with-maximum-ones) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2733-neither-minimum-nor-maximum) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -305,6 +306,7 @@
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2614-prime-in-diagonal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2614-prime-in-diagonal) |
 | [2643-row-with-maximum-ones](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2643-row-with-maximum-ones) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2965-find-missing-and-repeated-values](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2965-find-missing-and-repeated-values) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -858,6 +860,7 @@
 | [1765-map-of-highest-peak](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1765-map-of-highest-peak) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2608-shortest-cycle-in-a-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2608-shortest-cycle-in-a-graph) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Design
 |  |
@@ -953,6 +956,7 @@
 | [1631-path-with-minimum-effort](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1631-path-with-minimum-effort) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
@@ -1024,6 +1028,7 @@
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1631-path-with-minimum-effort](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1631-path-with-minimum-effort) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Prefix Sum
 |  |
