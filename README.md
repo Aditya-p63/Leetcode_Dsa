@@ -22,6 +22,7 @@
 | [0053-maximum-subarray](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0075-sort-colors) |
@@ -271,6 +272,7 @@
 | [0037-sudoku-solver](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0130-surrounded-regions) |
@@ -457,6 +459,7 @@
 | [0053-maximum-subarray](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0064-minimum-path-sum) |
 | [0115-distinct-subsequences](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
