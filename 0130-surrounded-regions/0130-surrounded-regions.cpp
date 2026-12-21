@@ -1,54 +1,47 @@
 class Solution {
-  public:
+public:
     int n, m;
-    void dfs(int i, int j, vector<vector<char>> &grid,
-             vector<vector<char>> &vis) {
-      vis[i][j] = 1;
-      int dx[] = {-1, 1, 0, 0};
-      int dy[] = {0, 0, -1, 1};
+    void solve(vector<vector<char>>& grid) {
+        // code here
+        n = grid.size();
+        m = grid[0].size();
+        vector<vector<int>> vis(n, vector<int>(m, 0));
+        queue<pair<int, int>> q;
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < m; j++) {
+                if(i==0 || j ==0 || i == n-1 || j == m-1 ){
+                    if(grid[i][j]=='O'){
+                        q.push({i,j});
+                        vis[i][j]=1;
+                    }
+                }
+            }
+        }
+        while (q.size() > 0) {
+            int x = q.front().first;
+            int y = q.front().second;
+            q.pop();
+            int dx[] = {-1, 1, 0, 0};
+            int dy[] = {0, 0, -1, 1};
+            for (int i = 0; i < 4; i++) {
+                int nx = x + dx[i];
+                int ny = y + dy[i];
 
-      for (int k = 0; k < 4; k++) {
-        int nx = i + dx[k];
-        int ny = j + dy[k];
-
-        if (nx >= 0 && nx < n && ny >= 0 && ny < m && grid[nx][ny] == 'O' &&
-            vis[nx][ny] == 0) {
-          dfs(nx, ny, grid, vis);
+                if (nx >= 0 && nx < n && ny >= 0 && ny < m &&
+                    grid[nx][ny] == 'O' && !vis[nx][ny]) {
+                    vis[nx][ny] = 1;
+                    q.push({nx, ny});
+                }
+            }
         }
-      }
-    }
-    void solve(vector<vector<char>> &grid) {
-      // Code here
-      n = grid.size();
-      m = grid[0].size();
-      vector<vector<char>> vis(n, vector<char>(m, 0));
-      for (int i = 0; i < n; i++) {
-        for (int j = 0; j < m; j++) {
-          if (grid[i][0] == 'O' && vis[i][0] == 0) {
-            dfs(i, j, grid, vis);
-          }
-          if (grid[i][m - 1] == 'O' && !vis[i][m - 1])
-            dfs(i, m - 1, grid, vis);
+        int count = 0;
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < m; j++) {
+                if (grid[i][j] == 'O' && !vis[i][j])
+                    grid[i][j] = 'X';
+            }
         }
-      }
-      for (int i = 0; i < n; i++) {
-        for (int j = 0; j < m; j++) {
-          if (grid[0][j] == 'O' && vis[0][j] == 0) {
-            dfs(i, j, grid, vis);
-          }
-          if (grid[n - 1][j] == 'O' && !vis[n - 1][j])
-            dfs(n - 1, j, grid, vis);
-        }
-      }
-      for (int i = 0; i < n; i++) {
-        for (int j = 0; j < m; j++) {
-          if (grid[i][j] == 'O' && !vis[i][j])
-            grid[i][j] = 'X';
-        }
-      }
     }
 };
 
-// issme mai phele sooch rha tha ki hum phele are surrounded zeros ko kr lenge means x mai transfom 
-// kr lenege but ye galat approach tha 
-// usse accha humsare boundary zero connected ko 1 mark kr lenge to bacha hua ko x mark kr payenge 
+// ye second method bfs se hai smae boundary wale ko phlee q m daall do then usse releated agar 1 hai and not vis then usse bhi daal do at last all not viisted 1 ko count kr lo
