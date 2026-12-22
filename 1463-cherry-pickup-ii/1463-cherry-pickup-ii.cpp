@@ -1,50 +1,59 @@
 
 class Solution {
 public:
-    int n, m;
-    int dp[71][71][71];
+    int cherryPickup(vector<vector<int>>& grid) {
+        int n = grid.size();
+        int m = grid[0].size();
 
-    int f(int i, int j1, int j2, vector<vector<int>>& grid) {
-        if (j1 < 0 || j2 < 0 || j1 >= m || j2 >= m)
-            return -1e9;
+        vector<vector<vector<int>>> dp(
+            n, vector<vector<int>>(m, vector<int>(m, 0))
+        );
 
-        if (i == n - 1) {
-            if (j1 == j2)
-                return grid[i][j1];
-            else
-                return grid[i][j2] + grid[i][j1];
-        }
-
-        if (dp[i][j1][j2] != -1)
-            return dp[i][j1][j2];
-
-        int maxi = -1e8;
-
-        for (int dx = -1; dx <= 1; dx++) {
-            for (int dy = -1; dy <= 1; dy++) {
-
-                int value = 0;
+        for (int j1 = 0; j1 < m; j1++) {
+            for (int j2 = 0; j2 < m; j2++) {
 
                 if (j1 == j2)
-                    value = grid[i][j1];
+                    dp[n - 1][j1][j2] = grid[n - 1][j1];
                 else
-                    value = grid[i][j1] + grid[i][j2];
-
-                value += f(i + 1, j1 + dx, j2 + dy, grid);
-
-                maxi = max(maxi, value);
+                    dp[n - 1][j1][j2] =
+                        grid[n - 1][j1] + grid[n - 1][j2];
             }
         }
 
-        return dp[i][j1][j2] = maxi;
-    }
+        for (int i = n - 2; i >= 0; i--) {
+            for (int j1 = 0; j1 < m; j1++) {
+                for (int j2 = 0; j2 < m; j2++) {
 
-    int cherryPickup(vector<vector<int>>& grid) {
-        n = grid.size();
-        m = grid[0].size();
+                    int maxi = -1e8;
 
-        memset(dp, -1, sizeof(dp));
+                    for (int dx = -1; dx <= 1; dx++) {
+                        for (int dy = -1; dy <= 1; dy++) {
 
-        return f(0, 0, m - 1, grid);
+                            int nj1 = j1 + dx;
+                            int nj2 = j2 + dy;
+
+                            if (nj1 >= 0 && nj1 < m &&
+                                nj2 >= 0 && nj2 < m) {
+
+                                int value = 0;
+
+                                if (j1 == j2)
+                                    value = grid[i][j1];
+                                else
+                                    value = grid[i][j1] + grid[i][j2];
+
+                                value += dp[i + 1][nj1][nj2];
+
+                                maxi = max(maxi, value);
+                            }
+                        }
+                    }
+
+                    dp[i][j1][j2] = maxi;
+                }
+            }
+        }
+
+        return dp[0][0][m - 1];
     }
 };
