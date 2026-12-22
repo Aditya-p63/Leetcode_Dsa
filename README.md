@@ -65,6 +65,7 @@
 | [0518-coin-change-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0542-01-matrix) |
+| [0560-subarray-sum-equals-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0721-accounts-merge) |
@@ -233,6 +234,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0560-subarray-sum-equals-k) |
 | [0721-accounts-merge](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0721-accounts-merge) |
 | [0771-jewels-and-stones](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0771-jewels-and-stones) |
 | [0781-rabbits-in-forest](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0781-rabbits-in-forest) |
@@ -1049,6 +1051,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0209-minimum-size-subarray-sum) |
 | [0410-split-array-largest-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0410-split-array-largest-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
