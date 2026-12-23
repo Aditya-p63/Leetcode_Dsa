@@ -256,6 +256,7 @@
 | [2094-finding-3-digit-even-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2094-finding-3-digit-even-numbers) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2262-total-appeal-of-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2301-match-substring-after-replacement) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2341-maximum-number-of-pairs-in-array) |
@@ -515,6 +516,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -704,6 +706,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2301-match-substring-after-replacement) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
