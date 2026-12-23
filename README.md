@@ -872,6 +872,7 @@
 | [1765-map-of-highest-peak](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1765-map-of-highest-peak) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1992-find-all-groups-of-farmland) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2608-shortest-cycle-in-a-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2608-shortest-cycle-in-a-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -970,6 +971,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -1024,6 +1026,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2608-shortest-cycle-in-a-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2608-shortest-cycle-in-a-graph) |
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 ## Union-Find
@@ -1179,11 +1182,13 @@
 | [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
