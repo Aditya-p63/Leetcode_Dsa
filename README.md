@@ -139,6 +139,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2032-two-out-of-three](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2032-two-out-of-three) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2050-parallel-courses-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2050-parallel-courses-iii) |
 | [2057-smallest-index-with-equal-value](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2057-smallest-index-with-equal-value) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -517,6 +518,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2050-parallel-courses-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2050-parallel-courses-iii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -1042,6 +1044,7 @@
 | [1791-find-center-of-star-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2050-parallel-courses-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2050-parallel-courses-iii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
@@ -1200,6 +1203,7 @@
 | [0802-find-eventual-safe-states](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2050-parallel-courses-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2050-parallel-courses-iii) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Directed Acyclic Graph
@@ -1207,6 +1211,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2050-parallel-courses-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2050-parallel-courses-iii) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Kosaraju's Algorithm
