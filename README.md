@@ -850,6 +850,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0112-path-sum) |
 | [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0130-surrounded-regions) |
@@ -926,6 +927,7 @@
 | [0098-validate-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0098-validate-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0112-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0144-binary-tree-preorder-traversal) |
@@ -946,6 +948,7 @@
 | [0079-word-search](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0098-validate-binary-search-tree) |
+| [0112-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0130-surrounded-regions) |
@@ -994,6 +997,7 @@
 | [0098-validate-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0098-validate-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0112-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0144-binary-tree-preorder-traversal) |
