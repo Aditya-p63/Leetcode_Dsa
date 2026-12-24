@@ -555,6 +555,7 @@
 | [0060-permutation-sequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0062-unique-paths) |
 | [0263-ugly-number](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0633-sum-of-square-numbers) |
@@ -1307,4 +1308,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
