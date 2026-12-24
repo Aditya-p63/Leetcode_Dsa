@@ -476,6 +476,7 @@
 | [0062-unique-paths](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0064-minimum-path-sum) |
+| [0072-edit-distance](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0120-triangle) |
@@ -668,6 +669,7 @@
 | [0020-valid-parentheses](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0058-length-of-last-word) |
+| [0072-edit-distance](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0115-distinct-subsequences) |
 | [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0127-word-ladder) |
