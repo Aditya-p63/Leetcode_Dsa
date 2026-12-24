@@ -486,6 +486,7 @@
 | [0118-pascals-triangle](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0132-palindrome-partitioning-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0198-house-robber) |
@@ -681,6 +682,7 @@
 | [0115-distinct-subsequences](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0115-distinct-subsequences) |
 | [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0127-word-ladder) |
+| [0132-palindrome-partitioning-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0205-isomorphic-strings) |
