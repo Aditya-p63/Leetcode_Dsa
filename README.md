@@ -26,6 +26,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0090-subsets-ii) |
@@ -286,6 +287,7 @@
 | [0064-minimum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0240-search-a-2d-matrix-ii) |
@@ -442,6 +444,7 @@
 | [0040-combination-sum-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0051-n-queens) |
+| [0079-word-search](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0090-subsets-ii) |
 | [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0494-target-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0494-target-sum) |
@@ -670,6 +673,7 @@
 | [0038-count-and-say](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0115-distinct-subsequences) |
 | [0126-word-ladder-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0127-word-ladder) |
@@ -939,6 +943,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0098-validate-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0114-flatten-binary-tree-to-linked-list) |
