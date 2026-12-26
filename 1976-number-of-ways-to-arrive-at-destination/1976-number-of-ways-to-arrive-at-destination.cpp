@@ -1,10 +1,10 @@
 class Solution {
 public:
-    using pii = pair<int, long long>;
+    int mod = 1e9 + 7;
 
     int countPaths(int n, vector<vector<int>>& roads) {
 
-        vector<vector<vector<int>>> adj(n);
+        vector<vector<pair<int, int>>> adj(n);
 
         for (auto x : roads) {
             int u = x[0], v = x[1], wt = x[2];
@@ -13,48 +13,49 @@ public:
             adj[v].push_back({u, wt});
         }
 
-        auto cmp = [](pii a, pii b) {
-            return a.second > b.second;
-        };
+        vector<pair<long long, int>> dist(n, {LLONG_MAX, 0});
 
-        int mod = 1e9 + 7;
-
-        priority_queue<pii, vector<pii>, decltype(cmp)> pq(cmp);
-
-        vector<long long> vis(n, LLONG_MAX);
-        vector<int> ways(n, 0);
+        priority_queue<
+            pair<long long, int>,
+            vector<pair<long long, int>>,
+            greater<pair<long long, int>>
+        > pq;
 
         pq.push({0, 0});
-        ways[0] = 1;
-        vis[0] = 0;
+
+        dist[0] = {0, 1};
 
         while (!pq.empty()) {
 
-            int node = pq.top().first;
-            long long wt = pq.top().second;
+            long long wt = pq.top().first;
+            int node = pq.top().second;
             pq.pop();
 
-            if (wt > vis[node])
+            if (wt > dist[node].first)
                 continue;
 
             for (auto x : adj[node]) {
 
-                int newnode = x[0];
-                long long newwt = x[1];
+                int currnode = x.first;
+                int currwt = x.second;
 
-                long long d = wt + newwt;
+                long long newwt = wt + currwt;
 
-                if (d < vis[newnode]) {
-                    vis[newnode] = d;
-                    pq.push({newnode, d});
-                    ways[newnode] = ways[node];
+                if (newwt < dist[currnode].first) {
+
+                    dist[currnode].first = newwt;
+                    dist[currnode].second = dist[node].second;
+
+                    pq.push({newwt, currnode});
                 }
-                else if (d == vis[newnode]) {
-                    ways[newnode] = (ways[newnode] + ways[node]) % mod;
+                else if (newwt == dist[currnode].first) {
+
+                    dist[currnode].second =
+                        (dist[currnode].second + dist[node].second) % mod;
                 }
             }
         }
 
-        return ways[n - 1];
+        return dist[n - 1].second;
     }
 };
