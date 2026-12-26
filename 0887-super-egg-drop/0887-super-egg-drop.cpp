@@ -1,39 +1,39 @@
 class Solution {
 public:
-    vector<vector<int>> dp;
+    int superEggDrop(int k, int n) {
 
-    int solve(int e, int f) {
-        if (f <= 1)
-            return f;
+        vector<vector<int>> dp(k + 1, vector<int>(n + 1, 0));
 
-        if (e == 1)
-            return f;
+        for (int j = 1; j <= n; j++)
+            dp[1][j] = j;
 
-        if (dp[e][f] != -1)
-            return dp[e][f];
+        for (int i = 1; i <= k; i++)
+            dp[i][1] = 1;
 
-        int low = 1, high = f;
-        int ans = INT_MAX;
+        for (int e = 2; e <= k; e++) {
+            for (int f = 2; f <= n; f++) {
 
-        while (low <= high) {
-            int mid = low + (high - low) / 2;
+                int low = 1, high = f;
+                int ans = INT_MAX;
 
-            int broken = solve(e - 1, mid - 1);
-            int notBroken = solve(e, f - mid);
+                while (low <= high) {
+                    int mid = low + (high - low) / 2;
 
-            ans = min(ans, 1 + max(broken, notBroken));
+                    int broken = dp[e - 1][mid - 1];
+                    int notBroken = dp[e][f - mid];
 
-            if (broken > notBroken)
-                high = mid - 1;
-            else
-                low = mid + 1;
+                    ans = min(ans, 1 + max(broken, notBroken));
+
+                    if (broken > notBroken)
+                        high = mid - 1;
+                    else
+                        low = mid + 1;
+                }
+
+                dp[e][f] = ans;
+            }
         }
 
-        return dp[e][f] = ans;
-    }
-
-    int superEggDrop(int k, int n) {
-        dp.assign(k + 1, vector<int>(n + 1, -1));
-        return solve(k, n);
+        return dp[k][n];
     }
 };
