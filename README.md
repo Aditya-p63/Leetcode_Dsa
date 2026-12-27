@@ -616,6 +616,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3894-traffic-signal-color](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -735,6 +736,7 @@
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3602-hexadecimal-and-hexatrigesimal-conversion) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
@@ -1129,6 +1131,7 @@
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/3894-traffic-signal-color) |
 ## Radix Sort
 |  |
 | ------- |
