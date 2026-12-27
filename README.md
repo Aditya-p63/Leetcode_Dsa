@@ -490,6 +490,7 @@
 | [0118-pascals-triangle](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0132-palindrome-partitioning-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -946,6 +947,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0145-binary-tree-postorder-traversal) |
@@ -968,6 +970,7 @@
 | [0098-validate-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0098-validate-binary-search-tree) |
 | [0112-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0133-clone-graph) |
@@ -1018,6 +1021,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0145-binary-tree-postorder-traversal) |
@@ -1337,5 +1341,6 @@
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
