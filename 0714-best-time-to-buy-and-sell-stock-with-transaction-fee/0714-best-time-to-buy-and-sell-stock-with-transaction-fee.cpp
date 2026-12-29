@@ -9,9 +9,9 @@ public:
             for (int j = 0; j <= 1; j++) {
                 int profit = INT_MIN;
                 if (j)
-                    profit = max(-prices[i] + dp[i + 1][0]-k, dp[i+ 1][1]);
+                    profit = max(-prices[i] + dp[i + 1][0], dp[i+ 1][1]);
                 else
-                    profit = max(prices[i] + dp[i + 1][1], dp[i + 1][0]);
+                    profit = max(prices[i] + dp[i + 1][1]-k, dp[i + 1][0]);
                 dp[i][j] = profit;
             }
         }
