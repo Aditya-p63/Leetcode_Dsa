@@ -1,20 +1,22 @@
 class Solution {
   public:
-  int f(vector<int> &prices ,int idx ,  bool isbuy,vector<vector<int>>&dp){
-      if(idx>=prices.size()){
-          return 0;
-      }
-      if(dp[idx][isbuy]!=-1) return dp[idx][isbuy];
-      int profit = INT_MIN;
-      if(isbuy)
-      profit = max(-prices[idx]+f(prices,idx+1,0,dp),f(prices,idx+1,1,dp));
-      else  profit = max(prices[idx]+f(prices,idx+2,1,dp),f(prices,idx+1,0,dp));
-      return dp[idx][isbuy] = profit;
-  }
+  
     int maxProfit(vector<int> &prices) {
-        // code here
-        int n  = prices.size();
-        vector<vector<int>>dp(n,vector<int>(2,-1));
-        return f(prices,0 , 1,dp);
+      // code here
+      int n = prices.size();
+      vector<vector<int>> dp(n + 2, vector<int>(2, 0));
+      for (int idx = n - 1; idx >= 0; idx--) {
+        for (int isbuy = 0; isbuy <= 1; isbuy++) {
+            
+                  int profit = INT_MIN;
+
+          if (isbuy)
+            profit = max(-prices[idx] + dp[idx + 1][0], dp[idx + 1][1]);
+          else
+            profit = max(prices[idx] + dp[idx + 2][1], dp[idx + 1][0]);
+          dp[idx][isbuy] = profit;
+        }
+      }
+      return dp[0][1];
     }
 };
