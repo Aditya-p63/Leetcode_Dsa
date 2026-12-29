@@ -51,6 +51,7 @@
 | [0260-single-number-iii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0347-top-k-frequent-elements) |
@@ -508,6 +509,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0392-is-subsequence) |
@@ -656,6 +658,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0367-valid-perfect-square) |
 | [0410-split-array-largest-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0493-reverse-pairs) |
@@ -1364,4 +1367,8 @@
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0543-diameter-of-binary-tree) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
