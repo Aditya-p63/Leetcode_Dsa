@@ -97,6 +97,7 @@
 | [1020-number-of-enclaves](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1020-number-of-enclaves) |
 | [1034-coloring-a-border](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1034-coloring-a-border) |
 | [1046-last-stone-weight](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1046-last-stone-weight) |
+| [1048-longest-string-chain](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1048-longest-string-chain) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1254-number-of-closed-islands) |
@@ -254,6 +255,7 @@
 | [0781-rabbits-in-forest](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0781-rabbits-in-forest) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1048-longest-string-chain](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1048-longest-string-chain) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1357-apply-discount-every-n-orders](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -362,6 +364,7 @@
 | [0905-sort-array-by-parity](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0977-squares-of-a-sorted-array) |
+| [1048-longest-string-chain](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1048-longest-string-chain) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/2000-reverse-prefix-of-word) |
@@ -427,6 +430,7 @@
 | [0950-reveal-cards-in-increasing-order](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0973-k-closest-points-to-origin](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0977-squares-of-a-sorted-array) |
+| [1048-longest-string-chain](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1048-longest-string-chain) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1402-reducing-dishes](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1402-reducing-dishes) |
@@ -531,6 +535,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0887-super-egg-drop](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0887-super-egg-drop) |
 | [0931-minimum-falling-path-sum](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0931-minimum-falling-path-sum) |
+| [1048-longest-string-chain](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1092-shortest-common-supersequence) |
 | [1137-n-th-tribonacci-number](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1143-longest-common-subsequence) |
@@ -732,6 +737,7 @@
 | [0696-count-binary-substrings](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0696-count-binary-substrings) |
 | [0721-accounts-merge](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0721-accounts-merge) |
 | [0771-jewels-and-stones](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0771-jewels-and-stones) |
+| [1048-longest-string-chain](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1092-shortest-common-supersequence) |
 | [1108-defanging-an-ip-address](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1108-defanging-an-ip-address) |
 | [1143-longest-common-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/1143-longest-common-subsequence) |
