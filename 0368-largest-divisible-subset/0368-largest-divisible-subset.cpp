@@ -1,45 +1,39 @@
 class Solution {
 public:
-    vector<int> largestDivisibleSubset(vector<int>& nums) {
-        int n = nums.size();
+    vector<int> largestDivisibleSubset(vector<int>& arr) {
+        int n = arr.size();
 
-        sort(nums.begin(), nums.end());
+        sort(arr.begin(), arr.end());
 
-        vector<int> dp(n, 1);
-        vector<int> parent(n);
-
-        int maxi = 1;
-        int last = 0;
-
-        for (int i = 0; i < n; i++) {
-            parent[i] = i;
-
-            for (int j = 0; j < i; j++) {
-
-                if (nums[i] % nums[j] == 0 &&
-                    dp[j] + 1 > dp[i]) {
-
-                    dp[i] = dp[j] + 1;
-                    parent[i] = j;
-                }
-            }
-
-            if (dp[i] > maxi) {
-                maxi = dp[i];
-                last = i;
-            }
-        }
+        vector<vector<int>> dp(n);
 
         vector<int> ans;
 
-        while (parent[last] != last) {
-            ans.push_back(nums[last]);
-            last = parent[last];
+        for (int i = 0; i < n; i++) {
+
+            dp[i] = {arr[i]};
+
+            for (int j = 0; j < i; j++) {
+
+                if (arr[i] % arr[j] == 0) {
+
+                    vector<int> temp = dp[j];
+                    temp.push_back(arr[i]);
+
+                    if (temp.size() > dp[i].size() ||
+                       (temp.size() == dp[i].size() && temp > dp[i])) {
+
+                        dp[i] = temp;
+                    }
+                }
+            }
+
+            if (dp[i].size() > ans.size() ||
+               (dp[i].size() == ans.size() && dp[i] > ans)) {
+
+                ans = dp[i];
+            }
         }
-
-        ans.push_back(nums[last]);
-
-        reverse(ans.begin(), ans.end());
 
         return ans;
     }
