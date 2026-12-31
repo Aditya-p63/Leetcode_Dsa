@@ -1386,4 +1386,8 @@
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aditya-p63/Leetcode_Dsa/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
